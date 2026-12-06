@@ -24,8 +24,9 @@ The published specification lives in the repository under `docs/`:
 
 | item | state |
 | --- | --- |
-| package layout | `src/sglalign` (kernel + metrics + pipeline + plugins) |
-| compatibility | 5.x entry points and `core.*` import paths preserved |
+| package layout | `src/sglalign` (kernel + metrics + pipeline + plugins); `src/core` removed |
+| compatibility | 5.x function names and signatures preserved; `core.*` paths removed |
 | default output | frozen (snapshot: 0 regressions, 0 intentional, 44 additive) |
 | reordering | opt-in (`modern=True`, `reorder_pipeline()`), 26-sentence corpus verified |
+| tooling | `pyproject.toml`, CI contract checks, dependabot |
 | tests | 133 passing locally; harness untracked by design |
